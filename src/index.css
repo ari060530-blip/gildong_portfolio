@@ -1,0 +1,52 @@
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #00FF41;
+  --color-accent: #FF007A;
+  --color-highlight: #FFFF00;
+  --color-background: #0a0a0a;
+  --color-card: #141414;
+  
+  --font-heading: "Pretendard", "Inter", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-sans: "Pretendard", "Inter", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-white font-sans overflow-x-hidden antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading tracking-tight;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0a; 
+}
+::-webkit-scrollbar-thumb {
+  background: #333; 
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00FF41; 
+}
+/* Custom Utilities */
+.text-stroke-primary {
+  -webkit-text-stroke: 1px var(--color-primary);
+}
+.text-stroke-white {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.5);
+}
+.text-stroke-black {
+  -webkit-text-stroke: 1.5px #000000;
+}
+.text-stroke-thin {
+  -webkit-text-stroke: 0.5px rgba(255, 255, 255, 0.3);
+}
